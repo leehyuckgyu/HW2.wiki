@@ -1,4 +1,4 @@
-![](./image/1.png)
+![](HW2/image/1.png)
 
 # Model
 
