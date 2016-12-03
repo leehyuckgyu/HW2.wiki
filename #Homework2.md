@@ -1,4 +1,4 @@
-![](./Image/1.png)# Model
+![](/Image/1.png)# Model
 
 ### Customer
 
