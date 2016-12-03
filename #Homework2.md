@@ -1,5 +1,4 @@
-[[HW2/image/1.PNG]]
-
+![](HW2/image/1.PNG)
 # Model
 
 ### Customer
