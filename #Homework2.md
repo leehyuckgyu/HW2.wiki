@@ -45,16 +45,14 @@
 
 * 대부분의 Method 들은 DAO, Service로 부터 얻은 데이터를 Model에 name, 객체(data)형식으로 저장하여 JSP가 사용할 수 있다.
 
-### DoRegister, DoLogin
+# Service
 
-* Post method 방식을 사용하여 Request에 따른 Business Logic, CustomerService를 수행한다.
+### CoursesService
 
-* Tomcat은 Cutomer객체를 생성하고 결과 값을 Bean에 저장하여 View를 통해 반환한다.
+* DAO 객체를 참조하며 DAO가 DB로부터 얻어온 데이터를 넘겨준다.
 
-### CustomerService
+# DAO
 
-* DoLogin, DoRegister 에서 접근해야 하므로 하나의 객체를 생성하여 공유한다. (외부에서는 Static Instance로 접근해야 한다.)
+### CourseDAO, CourseMapper
 
-* 일반적인 경우라면 사용자의 Login 정보를 DB에서 조회하여야 하지만 Map을 사용하여 Customer 정보를 저장하고 조회한다.
-
-* Customer Login Method 는 DoLogin에서 받은 ID와 Password를 확인하여 Map에 존재하는지 확인한다.
+* JDBC Template 을 사용하여 sql문을 작성하여 넘겨 DB에 접근하며 DB Server로 부터 얻어온 데이터를 객체에 저장하는 일을 담당한다.
