@@ -1,4 +1,11 @@
 ![](https://github.com/leehyuckgyu/HW2/blob/master/image/1.PNG)
+![](https://github.com/leehyuckgyu/HW2/blob/master/image/2.PNG)
+![](https://github.com/leehyuckgyu/HW2/blob/master/image/3.PNG)
+![](https://github.com/leehyuckgyu/HW2/blob/master/image/4.PNG)
+![](https://github.com/leehyuckgyu/HW2/blob/master/image/5.PNG)
+![](https://github.com/leehyuckgyu/HW2/blob/master/image/6.PNG)
+![](https://github.com/leehyuckgyu/HW2/blob/master/image/7.PNG)
+
 # Model
 
 ### Customer
