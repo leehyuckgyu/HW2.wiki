@@ -1,4 +1,4 @@
-[[1.PNG]]
+![](https://github.com/leehyuckgyu/HW2/blob/master/image/1.PNG)
 # Model
 
 ### Customer
