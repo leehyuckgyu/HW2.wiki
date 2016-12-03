@@ -1,4 +1,4 @@
-![asd](HW2/image/1.PNG)
+![asd]([HW2/image/1.PNG])
 
 # Model
 
