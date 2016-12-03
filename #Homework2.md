@@ -8,29 +8,42 @@
 
 # Model
 
-### Customer
+### Course
 
-* Bean이라 불리우는 객체로 Customer클래스를 정의한다.
+* 기본적인 수강 정보를 담고 있는 클래스
 
-* 라이브러리를 추가하여 @getter, @setter 등 어노테이션을 사용하면 각 변수에 접근하는 함수를 따로 생성하지 않아도 된다.
-
-# View(JSP)
-
-### RegisterForm, LoginForm
-
-* 사용자(Browser)가 HTML로 작성된 JSP를 보고 Form Data를 작성하여 Request 한다.
-
-### RegisterSuccess, LoginSuccess, LoginFail
-
-* Tomcat(Container)은 Request에 대한 Response를 동적으로 생성하여 사용자에게 보여준다.
-
-* RegisterSuccess.JSP는 회원가입에 대한 결과를 보여주는데 JAVA코드 대신 Expression Language를 사용한다. (권장)
-
-# Controller(Business Logic)
+# View
 
 ### Home
 
-* Index.jsp에서 Action Parameter를 넘겨 받아 요청한 Page로 Forwarding 한다.
+* 기본 메뉴 : 학기별 이수 총 학점 / 이수 구분별 학점 / 수강 신청 / 수강 신청 조회
+
+### SumCreditBySemester, SumCreditByCategory
+
+* 각 Page에 해당하는 Method를 수행하고 결과 모델을 받아(items) JSTL로 화면에 출력한다.
+
+* BySemetser는 각 1~8학기에 취득한 학점 정보를 담고 있고 ByCategory는 교과 구분에 따라 취득한 학점 정보를 담는다.
+
+### NewCource
+
+* 수강신청 Page로 사용자가 입력한 Form Data를 Post Method로 전달한다.
+
+* Model에서 정한 제약사항으로 위반했을 시 Error Message를 출력하는 라이브러리를 추가했지만 오류가 많이나 변수에 따로 Validation을 설정하지 못했습니다.
+
+### NewCourceInfo
+
+* 사용자가 입력한 Data를 DB Server에 저장하며 내부적으로 쿼리문을 처리하여 저장된 Data를 불러와 화면에 출력한다. (역시 itmes="Model")
+
+
+# Controller
+
+### CourseController, HomeController
+
+* Root Context는 Homework2으로 home.jsp를 호출한다.
+
+* CourseController에 있는 각 Method들은 @RequestMapping에 따라 해당하는 URL에 요청이 들어오면 Method를 수행하고 JSP로 이동한다.
+
+* 대부분의 Method 들은 DAO, Service로 부터 얻은 데이터를 Model에 name, 객체(data)형식으로 저장하여 JSP가 사용할 수 있다.
 
 ### DoRegister, DoLogin
 
